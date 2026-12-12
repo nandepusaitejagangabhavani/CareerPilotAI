@@ -1,0 +1,413 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f7f6ff;
+    color: #25213b;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    box-shadow: 0 3px 20px rgba(0,0,0,0.04);
+}
+
+.navbar h2 {
+    color: #7044d8;
+    font-size: 25px;
+}
+
+.navbar span {
+    color: #77718a;
+    font-size: 14px;
+}
+
+/* Main Container */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #eee7ff, #ffffff);
+    border-radius: 25px;
+    margin-bottom: 35px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e5d9ff;
+    color: #7044d8;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #8054e8;
+}
+
+.hero p {
+    color: #77718a;
+    font-size: 17px;
+}
+
+/* Feature Cards */
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    margin-bottom: 28px;
+    border: 1px solid #eee9fa;
+    box-shadow: 0 8px 30px rgba(60,40,100,0.05);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(60,40,100,0.09);
+}
+
+.card h2 {
+    color: #35265d;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #77718a;
+    margin-bottom: 20px;
+}
+
+/* Forms */
+label {
+    display: block;
+    font-weight: 600;
+    margin: 20px 0 9px;
+    color: #40365a;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ded8ed;
+    border-radius: 11px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fff;
+    color: #30264b;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #8054e8;
+    box-shadow: 0 0 0 3px rgba(128,84,232,0.12);
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(120deg,#7044d8,#9b62ed);
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(112,68,216,0.25);
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+/* Results */
+.result {
+    margin-top: 25px;
+    padding: 25px;
+    background: #faf8ff;
+    border: 1px solid #e8e0fa;
+    border-radius: 15px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.result h2,
+.result h3 {
+    color: #7044d8;
+    margin: 18px 0 10px;
+}
+
+.result pre {
+    white-space: pre-wrap;
+    font-family: inherit;
+}
+
+/* Progress */
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0 10px;
+    font-weight: 600;
+    color: #7044d8;
+}
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background: #e9e3f6;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg,#7044d8,#ad80f5);
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+/* Roadmap Tasks */
+#roadmapTasks {
+    display: grid;
+    gap: 12px;
+}
+
+#roadmapTasks label {
+    padding: 14px;
+    background: #faf8ff;
+    border-radius: 10px;
+    margin: 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #8a829b;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .container {
+        padding: 20px 14px;
+    }
+
+    .hero {
+        padding: 45px 15px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    .progress-info {
+        font-size: 13px;
+    }
+}
+
+/* Navigation Menu */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #51476b;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #8054e8;
+}
+
+@media (max-width: 850px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+.nav-links a {
+    position: relative;
+    padding: 6px 0;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #8054e8;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Responsive Improvements */
+@media (max-width: 600px) {
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: white;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    input, select, textarea, button {
+        font-size: 14px;
+    }
+
+    .result {
+        padding: 16px;
+    }
+}
+
+/* Login Page */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #eee7ff, #f9f7ff);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 40px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(60, 40, 100, 0.12);
+}
+
+.login-card h1 {
+    text-align: center;
+    color: #7044d8;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #77718a;
+    margin-bottom: 30px;
+}
+
+.login-card h2 {
+    text-align: center;
+    color: #35265d;
+    margin-bottom: 20px;
+}
+
+.login-card button {
+    margin-top: 25px;
+}
+
+.signup-text {
+    text-align: center;
+    margin-top: 22px;
+    color: #77718a;
+}
+
+.signup-text a,
+.back-home {
+    color: #8054e8;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+}
+
+@media (max-width: 500px) {
+    .login-card {
+        padding: 25px;
+    }
+}

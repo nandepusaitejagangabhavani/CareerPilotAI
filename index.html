@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPilot AI | Your Career Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<header class="navbar">
+    <h2>🚀 CareerPilot AI</h2>
+
+    <nav class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#careerSection">Career Finder</a>
+    <a href="#skillGapSection">Skill Analyzer</a>
+    <a href="#interviewSection">Interview Prep</a>
+    <a href="#roadmapSection">Roadmap</a>
+
+    <span id="userName">Welcome!</span>
+    <button id="logoutBtn" type="button">Logout</button>
+</nav>
+</header>
+
+
+    <main class="container">
+
+        <!-- Hero Section -->
+<section class="hero" id="home">            <p class="tag">YOUR PERSONAL CAREER COMPANION</p>
+            <h1>Discover Your <span>Dream Career</span></h1>
+            <p>
+                Explore career paths, discover your strengths
+                and plan your future.
+            </p>
+        </section>
+
+
+        <!-- 1. Career Recommendation -->
+<section class="card" id="careerSection">
+            <h2>🎯 Find Your Career Path</h2>
+            <p>Tell us a little about yourself.</p>
+
+            <form id="careerForm">
+
+                <label for="interest">What interests you?</label>
+
+                <select id="interest" required>
+                    <option value="">Select your interest</option>
+                    <option value="technology">Technology & Coding</option>
+                    <option value="business">Business & Management</option>
+                    <option value="design">Design & Creativity</option>
+                    <option value="science">Science & Research</option>
+                    <option value="communication">Communication & Writing</option>
+                </select>
+
+                <label for="education">Your education level</label>
+
+                <select id="education" required>
+                    <option value="">Select education</option>
+                    <option>High School</option>
+                    <option>College Student</option>
+                    <option>Graduate</option>
+                    <option>Postgraduate</option>
+                    <option>Working Professional</option>
+                </select>
+
+                <label for="skills">Your current skills</label>
+
+                <input
+                    id="skills"
+                    type="text"
+                    placeholder="e.g. Python, HTML, Communication"
+                    required
+                >
+
+                <button type="submit">
+                    Discover My Career →
+                </button>
+
+            </form>
+
+            <div id="result" class="result" hidden></div>
+
+        </section>
+
+
+        <!-- 2. AI Skill Gap Analyzer -->
+        <section class="card" id="skillGapSection">
+
+            <h2>🧠 AI Skill Gap Analyzer</h2>
+
+            <p>
+                Find out which skills you already have
+                and what you need to learn for your dream career.
+            </p>
+
+            <form id="skillGapForm">
+
+                <label for="targetCareer">
+                    Choose your target career
+                </label>
+
+                <input
+                    type="text"
+                    id="targetCareer"
+                    placeholder="e.g. Data Analyst, Web Developer"
+                    required
+                >
+
+                <label for="currentSkills">
+                    What skills do you already know?
+                </label>
+
+                <textarea
+                    id="currentSkills"
+                    rows="4"
+                    placeholder="e.g. Python basics, HTML, CSS, Excel"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Analyze My Skills →
+                </button>
+
+            </form>
+
+            <div id="skillGapResult" class="result" hidden></div>
+
+        </section>
+
+
+        <!-- 3. AI Interview Preparation -->
+        <section class="card" id="interviewSection">
+
+            <h2>🎤 AI Interview Preparation</h2>
+
+            <p>
+                Prepare for your dream job with AI-generated
+                interview questions and sample answers.
+            </p>
+
+            <form id="interviewForm">
+
+                <label for="interviewCareer">
+                    Select your target career
+                </label>
+
+                <input
+                    type="text"
+                    id="interviewCareer"
+                    placeholder="e.g. Data Analyst"
+                    required
+                >
+
+                <label for="interviewLevel">
+                    Select your experience level
+                </label>
+
+                <select id="interviewLevel" required>
+                    <option value="">Select your level</option>
+                    <option value="Beginner / Fresher">
+                        Beginner / Fresher
+                    </option>
+                    <option value="Intermediate">
+                        Intermediate
+                    </option>
+                    <option value="Experienced Professional">
+                        Experienced Professional
+                    </option>
+                </select>
+
+                <button type="submit">
+                    Prepare Me for Interview →
+                </button>
+
+            </form>
+
+            <div id="interviewResult" class="result" hidden></div>
+
+        </section>
+
+        <!-- 4. 30-Day Learning Roadmap -->
+        <section id="roadmapSection" class="card" hidden>
+
+            <h2>📚 Your 30-Day Learning Roadmap</h2>
+
+            <p id="roadmapCareer">
+                Follow your daily learning tasks
+                and track your progress.
+            </p>
+
+            <div class="progress-info">
+
+                <span id="completedCount">
+                    0 / 30 Days Completed
+                </span>
+
+                <span id="progressPercent">0%</span>
+
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar" class="progress-fill"></div>
+            </div>
+
+            <div id="roadmapTasks"></div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            © 2026 CareerPilot AI. Built for your future.
+        </footer>
+
+    </main>
+
+<script type="module" src="script.js"></script>
+<script type="module" src="auth.js"></script>
+</body>
+</html>
